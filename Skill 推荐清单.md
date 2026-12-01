@@ -33,6 +33,9 @@
 - **ChatCut（剪辑插件）**　已经有视频素材，想用自然语言说清哪里要剪、字幕怎么改时，让助手把修改做到 ChatCut 时间线上，再回放检查。<br>
   [官方插件说明](https://chatcut.io/docs/agent-plugin) · [剪辑演示笔记](主题/AI与效率.md#work-7693392683084484179)
 
+- **TikTok 竖屏口播剪辑（tiktok-talking-head-edit）**　手上有原片、口播稿和配图时，用 ChatCut 收短停顿，把图卡和字幕排在手机界面不易遮挡的位置。人物做轻美颜，每期按服装选纯色背景。<br>
+  [技能说明](skills/tiktok-talking-head-edit/SKILL.md) · [安装与使用](skills/tiktok-talking-head-edit/README.md)
+
 ## 科研与论文
 
 同一篇科研笔记覆盖六种任务，原片清单列出下面 11 个项目。可以从自己卡住的环节选一个，例如已有论文草稿、只差示意图时，直接看「科研配图」这项。[六类科研任务笔记](主题/AI与效率.md#work-7685700241189834024) · [原作项目清单](https://www.douyin.com/video/7685700241189834024)
